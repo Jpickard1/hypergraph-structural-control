@@ -43,13 +43,27 @@ The paper makes the following contributions:
 ├── environment.yml        # Conda environment for reproducing experiments  
 ├── LICENSE  
 ├── README.md  
-├── codes/                 # Python scripts and Jupyter notebooks for experiments and figure generation  
+├── codes/                 # Python scripts for experiments and figure generation  
 ├── data/                  # Experimental results and intermediate outputs
 └── figures/               # Figures included in the paper
 ```
+
+## Data Access
+
+The five contact datasets were collected by the [SocioPatterns](http://www.sociopatterns.org/) collaboration. 
+
+| Setting | Files | Save to | Original source |
+|---|---|---|---|
+| Primary school | [nverts](https://raw.githubusercontent.com/arbenson/ScHoLP-Data/master/contact-primary-school/contact-primary-school-nverts.txt.gz), [simplices](https://raw.githubusercontent.com/arbenson/ScHoLP-Data/master/contact-primary-school/contact-primary-school-simplices.txt.gz) | `data/contact-primary-school/` | [SocioPatterns](https://sociopatterns.org/datasets/primary-school-temporal-network-data/) |
+| High school | [nverts](https://raw.githubusercontent.com/arbenson/ScHoLP-Data/master/contact-high-school/contact-high-school-nverts.txt.gz), [simplices](https://raw.githubusercontent.com/arbenson/ScHoLP-Data/master/contact-high-school/contact-high-school-simplices.txt.gz) | `data/contact-high-school/` | [SocioPatterns](https://sociopatterns.org/datasets/high-school-contact-and-friendship-networks/) |
+| Hospital ward | [hc.rda](https://raw.githubusercontent.com/cran/sand/master/data/hc.rda) | `data/raw/sand_hc.rda` (renamed) | [SocioPatterns](https://sociopatterns.org/datasets/hospital-ward-dynamic-contact-network/) |
+| Conference | [f2f_hypertext.rda](https://raw.githubusercontent.com/schochastics/networkdata/main/data/f2f_hypertext.rda) | `data/raw/` | [SocioPatterns](https://sociopatterns.org/datasets/hypertext-2009-dynamic-contact-network/) |
+| Exhibition | [f2f_infectious.rda](https://raw.githubusercontent.com/schochastics/networkdata/main/data/f2f_infectious.rda) | `data/raw/` | [SocioPatterns](https://sociopatterns.org/datasets/infectious-sociopatterns-dynamic-contact-networks/) |
+
 ---
 
 ## Contributors
 - [Joshua Pickard](https://github.com/Jpickard1), Broad Institute of MIT and Harvard
 - [Xin Mao](https://scholar.google.com/citations?user=uMLBc7gAAAAJ&hl=en), UNC School of Data Science and Society
+- [Shiyi Yang](https://scholar.google.com/citations?user=x_66ZZIAAAAJ)
 - [Can Chen](https://tarheels.live/canc/), UNC School of Data Science and Society
